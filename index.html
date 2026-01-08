@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>First Preference Consultancy - Zimbabwe</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#0F172A',
+                        secondary: '#C5A059',
+                        light: '#F8FAFC',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Montserrat', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style>
+        .btn {
+            padding: 0.75rem 1.5rem;
+            border-radius: 0.375rem;
+            font-weight: 500;
+            transition: all 0.3s;
+        }
+        .btn-primary {
+            background-color: #C5A059;
+            color: #0F172A;
+        }
+        .btn-primary:hover {
+            opacity: 0.9;
+            transform: translateY(-2px);
+        }
+        .btn-secondary {
+            background-color: transparent;
+            border: 2px solid #C5A059;
+            color: #C5A059;
+        }
+        .btn-secondary:hover {
+            background-color: #C5A059;
+            color: #0F172A;
+            transform: translateY(-2px);
+        }
+        .service-card {
+            transition: all 0.3s ease;
+        }
+        .service-card:hover {
+            transform: translateY(-5px);
+        }
+    </style>
+</head>
+<body class="bg-primary text-light font-sans">
+    <!-- Navigation -->
+    <nav class="fixed w-full bg-primary/95 backdrop-blur-sm z-50 shadow-lg">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex justify-between items-center">
+                <a href="#home" class="text-2xl font-bold text-secondary font-heading flex items-center">
+                    <span class="bg-secondary text-primary px-3 py-1 rounded mr-2">FP</span>
+                    First Preference
+                </a>
+                
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="text-light hover:text-secondary transition-colors font-medium">Home</a>
+                    <a href="#services" class="text-light hover:text-secondary transition-colors font-medium">Services</a>
+                    <a href="#compliance" class="text-light hover:text-secondary transition-colors font-medium">Compliance</a>
+                    <a href="#about" class="text-light hover:text-secondary transition-colors font-medium">About</a>
+                    <a href="#contact" class="btn btn-primary">Contact Us</a>
+                </div>
+                
+                <button class="md:hidden text-2xl text-light" id="mobile-menu-button">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+            
+            <!-- Mobile Menu -->
+            <div class="md:hidden hidden pt-4" id="mobile-menu">
+                <div class="flex flex-col space-y-4">
+                    <a href="#home" class="text-light hover:text-secondary py-2">Home</a>
+                    <a href="#services" class="text-light hover:text-secondary py-2">Services</a>
+                    <a href="#compliance" class="text-light hover:text-secondary py-2">Compliance</a>
+                    <a href="#about" class="text-light hover:text-secondary py-2">About</a>
+                    <a href="#contact" class="btn btn-primary mt-2 text-center">Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="min-h-screen flex items-center pt-20 bg-gradient-to-br from-primary to-gray-900">
+        <div class="container mx-auto px-6 py-20">
+            <div class="max-w-4xl mx-auto text-center">
+                <h1 class="text-4xl md:text-6xl font-bold mb-6 font-heading leading-tight">
+                    Precision in <span class="text-secondary">Figures</span>.<br>
+                    Excellence in <span class="text-secondary">Strategy</span>.
+                </h1>
+                <p class="text-xl md:text-2xl text-gray-300 mb-12 max-w-3xl mx-auto">
+                    Zimbabwe's trusted partner for comprehensive Secretarial, Accounting, and Audit solutions. 
+                    We streamline your compliance so you can focus on growth.
+                </p>
+                <div class="flex flex-col sm:flex-row justify-center gap-6">
+                    <a href="#contact" class="btn btn-primary">
+                        Book a Consultation
+                        <i class="fas fa-arrow-right ml-2"></i>
+                    </a>
+                    <a href="#services" class="btn btn-secondary">
+                        Our Services
+                        <i class="fas fa-chevron-down ml-2"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-gray-900">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <span class="text-secondary font-medium mb-2 inline-block">OUR SERVICES</span>
+                <h2 class="text-3xl md:text-4xl font-bold mb-4 font-heading">Comprehensive Business Solutions</h2>
+                <div class="w-20 h-1 bg-secondary mx-auto"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="bg-gray-800/50 rounded-xl p-8 service-card border border-gray-700/50 hover:border-secondary/30">
+                    <div class="w-16 h-16 bg-secondary/10 rounded-xl flex items-center justify-center mb-6">
+                        <i class="fas fa-file-signature text-3xl text-secondary"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 font-heading">Secretarial Services</h3>
+                    <p class="text-gray-400 mb-4">Company registrations, annual returns, and board support to keep your business compliant.</p>
+                    <a href="#contact" class="text-secondary font-medium inline-flex items-center">
+                        Learn more <i class="fas fa-arrow-right ml-2 text-sm"></i>
+                    </a>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="bg-gray-800/50 rounded-xl p-8 service-card border border-gray-700/50 hover:border-secondary/30">
+                    <div class="w-16 h-16 bg-secondary/10 rounded-xl flex items-center justify-center mb-6">
+                        <i class="fas fa-calculator text-3xl text-secondary"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 font-heading">Accounting Services</h3>
+                    <p class="text-gray-400 mb-4">Comprehensive bookkeeping, financial reporting, and payroll management.</p>
+                    <a href="#contact" class="text-secondary font-medium inline-flex items-center">
+                        Learn more <i class="fas fa-arrow-right ml-2 text-sm"></i>
+                    </a>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="bg-gray-800/50 rounded-xl p-8 service-card border border-gray-700/50 hover:border-secondary/30">
+                    <div class="w-16 h-16 bg-secondary/10 rounded-xl flex items-center justify-center mb-6">
+                        <i class="fas fa-shield-alt text-3xl text-secondary"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 font-heading">Auditing & Assurance</h3>
+                    <p class="text-gray-400 mb-4">External and internal audits with comprehensive risk assessment.</p>
+                    <a href="#contact" class="text-secondary font-medium inline-flex items-center">
+                        Learn more <i class="fas fa-arrow-right ml-2 text-sm"></i>
+                    </a>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="bg-gray-800/50 rounded-xl p-8 service-card border border-gray-700/50 hover:border-secondary/30">
+                    <div class="w-16 h-16 bg-secondary/10 rounded-xl flex items-center justify-center mb-6">
+                        <i class="fas fa-landmark text-3xl text-secondary"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 font-heading">Tax & Advisory</h3>
+                    <p class="text-gray-400 mb-4">Expert ZIMRA compliance, tax planning, and VAT services.</p>
+                    <a href="#contact" class="text-secondary font-medium inline-flex items-center">
+                        Learn more <i class="fas fa-arrow-right ml-2 text-sm"></i>
+                    </a>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="bg-gray-800/50 rounded-xl p-8 service-card border border-gray-700/50 hover:border-secondary/30">
+                    <div class="w-16 h-16 bg-secondary/10 rounded-xl flex items-center justify-center mb-6">
+                        <i class="fas fa-lightbulb text-3xl text-secondary"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 font-heading">Business Advisory</h3>
+                    <p class="text-gray-400 mb-4">Strategic planning, business valuations, and ZIA/ZIDA licensing.</p>
+                    <a href="#contact" class="text-secondary font-medium inline-flex items-center">
+                        Learn more <i class="fas fa-arrow-right ml-2 text-sm"></i>
+                    </a>
+                </div>
+
+                <!-- Service 6 -->
+                <div class="bg-gray-800/50 rounded-xl p-8 service-card border border-gray-700/50 hover:border-secondary/30">
+                    <div class="w-16 h-16 bg-secondary/10 rounded-xl flex items-center justify-center mb-6">
+                        <i class="fas fa-file-invoice text-3xl text-secondary"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 font-heading">ZIMRA Compliance</h3>
+                    <p class="text-gray-400 mb-4">Expert assistance with ZIMRA Tax Clearances (ITF263) and regulatory filings.</p>
+                    <a href="#contact" class="text-secondary font-medium inline-flex items-center">
+                        Learn more <i class="fas fa-arrow-right ml-2 text-sm"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Compliance Section -->
+    <section id="compliance" class="py-20 bg-gray-800">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto text-center">
+                <span class="text-secondary font-medium mb-2 inline-block">ZIMBABWE COMPLIANCE</span>
+                <h2 class="text-3xl md:text-4xl font-bold mb-6 font-heading">Navigating Zimbabwe's Regulatory Landscape</h2>
+                <div class="w-20 h-1 bg-secondary mx-auto mb-12"></div>
+                
+                <div class="grid md:grid-cols-2 gap-8 text-left mb-12">
+                    <div class="bg-gray-900/50 p-6 rounded-xl border border-gray-700/50">
+                        <div class="flex items-start">
+                            <div class="text-secondary text-2xl mr-4">
+                                <i class="fas fa-file-invoice"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold mb-2">ZIMRA Compliance</h3>
+                                <p class="text-gray-400">Expert handling of all ZIMRA requirements including tax clearances (ITF263), VAT, PAYE, and corporate tax filings.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-gray-900/50 p-6 rounded-xl border border-gray-700/50">
+                        <div class="flex items-start">
+                            <div class="text-secondary text-2xl mr-4">
+                                <i class="fas fa-building"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold mb-2">PRAZ Registration</h3>
+                                <p class="text-gray-400">Assistance with Procurement Regulatory Authority of Zimbabwe registration and compliance.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <a href="#contact" class="btn btn-secondary inline-flex items-center">
+                    Get Compliance Support
+                    <i class="fas fa-arrow-right ml-2"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section id="about" class="py-20 bg-gray-900">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <span class="text-secondary font-medium mb-2 inline-block">WHY CHOOSE US</span>
+                <h2 class="text-3xl md:text-4xl font-bold mb-4 font-heading">Your Trusted Partner in Zimbabwe</h2>
+                <div class="w-20 h-1 bg-secondary mx-auto mb-12"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+                <!-- Reason 1 -->
+                <div class="bg-gray-800/50 p-8 rounded-xl text-center border border-gray-700/50 hover:border-secondary/30 transition-all">
+                    <div class="w-20 h-20 bg-secondary/10 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-map-marker-alt text-3xl text-secondary"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 font-heading">Local Expertise</h3>
+                    <p class="text-gray-400">Deep understanding of Zimbabwe's unique business environment and regulatory requirements.</p>
+                </div>
+                
+                <!-- Reason 2 -->
+                <div class="bg-gray-800/50 p-8 rounded-xl text-center border border-gray-700/50 hover:border-secondary/30 transition-all">
+                    <div class="w-20 h-20 bg-secondary/10 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-lock text-3xl text-secondary"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 font-heading">Data Security</h3>
+                    <p class="text-gray-400">Your sensitive information is protected with enterprise-grade security measures.</p>
+                </div>
+                
+                <!-- Reason 3 -->
+                <div class="bg-gray-800/50 p-8 rounded-xl text-center border border-gray-700/50 hover:border-secondary/30 transition-all">
+                    <div class="w-20 h-20 bg-secondary/10 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-handshake text-3xl text-secondary"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 font-heading">Integrity</h3>
+                    <p class="text-gray-400">We operate with the highest ethical standards and professionalism.</p>
+                </div>
+            </div>
+            
+            <!-- Professional Memberships -->
+            <div class="mt-20 pt-12 border-t border-gray-800">
+                <h3 class="text-2xl font-bold text-center mb-8 font-heading">Professional Memberships</h3>
+                <div class="flex flex-wrap justify-center items-center gap-8 opacity-80">
+                    <div class="bg-white p-4 rounded-lg w-32 h-20 flex items-center justify-center">
+                        <span class="font-bold text-gray-800">ICAZ</span>
+                    </div>
+                    <div class="bg-white p-4 rounded-lg w-32 h-20 flex items-center justify-center">
+                        <span class="font-bold text-gray-800">ACCA</span>
+                    </div>
+                    <div class="bg-white p-4 rounded-lg w-32 h-20 flex items-center justify-center">
+                        <span class="font-bold text-gray-800">PAAB</span>
+                    </div>
+                    <div class="bg-white p-4 rounded-lg w-32 h-20 flex items-center justify-center">
+                        <span class="font-bold text-gray-800">ZIMRA</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-gray-800">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto">
+                <div class="text-center mb-12">
+                    <span class="text-secondary font-medium mb-2 inline-block">CONTACT US</span>
+                    <h2 class="text-3xl md:text-4xl font-bold mb-4 font-heading">Get In Touch</h2>
+                    <p class="text-gray-400 max-w-2xl mx-auto">Have questions or ready to get started? Our team is here to help you navigate your business needs.</p>
+                </div>
+                
+                <div class="bg-gray-900/50 rounded-xl p-8 md:p-12 border border-gray-700/50">
+                    <form class="space-y-6">
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div>
+                                <label class="block text-gray-300 mb-2" for="name">Full Name</label>
+                                <input type="text" id="name" class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-secondary focus:border-transparent" placeholder="Your Name">
+                            </div>
+                            <div>
+                                <label class="block text-gray-300 mb-2" for="email">Email Address</label>
+                                <input type="email" id="email" class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-secondary focus:border-transparent" placeholder="your.email@example.com">
+                            </div>
+                        </div>
+                        
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div>
+                                <label class="block text-gray-300 mb-2" for="phone">Phone Number</label>
+                                <input type="tel" id="phone" class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-secondary focus:border-transparent" placeholder="+263 77 123 4567">
+                            </div>
+                            <div>
+                                <label class="block text-gray-300 mb-2" for="service">Service Interest</label>
+                                <select id="service" class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-secondary focus:border-transparent">
+                                    <option value="">Select a service</option>
+                                    <option value="secretarial">Secretarial Services</option>
+                                    <option value="accounting">Accounting Services</option>
+                                    <option value="auditing">Auditing & Assurance</option>
+                                    <option value="tax">Tax & Advisory</option>
+                                    <option value="business">Business Advisory</option>
+                                    <option value="zimra">ZIMRA Compliance</option>
+                                    <option value="praz">PRAZ Registration</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <label class="block text-gray-300 mb-2" for="message">Your Message</label>
+                            <textarea id="message" rows="4" class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-secondary focus:border-transparent" placeholder="How can we assist you today?"></textarea>
+                        </div>
+                        
+                        <div class="flex items-center">
+                            <input type="checkbox" id="privacy" class="h-4 w-4 text-secondary focus:ring-secondary border-gray-700 rounded">
+                            <label for="privacy" class="ml-2 text-sm text-gray-400">
+                                I agree to the <a href="#" class="text-secondary hover:underline">Privacy Policy</a> and <a href="#" class="text-secondary hover:underline">Terms of Service</a>
+                            </label>
+                        </div>
+                        
+                        <button type="submit" class="w-full btn btn-primary py-4 text-lg font-medium">
+                            Send Message
+                            <i class="fas fa-paper-plane ml-2"></i>
+                        </button>
+                    </form>
+                </div>
+                
+                <!-- Contact Info -->
+                <div class="grid md:grid-cols-3 gap-8 mt-16">
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-secondary/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-map-marker-alt text-2xl text-secondary"></i>
+                        </div>
+                        <h3 class="text-lg font-bold mb-2">Our Location</h3>
+                        <p class="text-gray-400">123 Business Park<br>Harare, Zimbabwe</p>
+                    </div>
+                    
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-secondary/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-phone-alt text-2xl text-secondary"></i>
+                        </div>
+                        <h3 class="text-lg font-bold mb-2">Phone Number</h3>
+                        <p class="text-gray-400">+263 77 123 4567<br>+263 24 2123456</p>
+                    </div>
+                    
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-secondary/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-envelope text-2xl text-secondary"></i>
+                        </div>
+                        <h3 class="text-lg font-bold mb-2">Email Address</h3>
+                        <p class="text-gray-400">info@firstpref.co.zw<br>support@firstpref.co.zw</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WhatsApp Float -->
+    <a href="https://wa.me/263771234567" target="_blank" class="fixed bottom-6 right-6 w-14 h-14 bg-green-500 text-white rounded-full flex items-center justify-center shadow-lg hover:bg-green-600 transition-colors z-40">
+        <i class="fab fa-whatsapp text-2xl"></i>
+    </a>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 py-12 border-t border-gray-800">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-8 mb-12">
+                <div>
+                    <h3 class="text-xl font-bold text-white mb-4 font-heading">First Preference</h3>
+                    <p class="text-gray-400 mb-4">Your trusted partner for professional business solutions in Zimbabwe. We help businesses navigate compliance and achieve sustainable growth.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-secondary transition-colors">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-secondary transition-colors">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-secondary transition-colors">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-secondary transition-colors">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-bold text-white mb-4 font-heading">Quick Links</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#home" class="text-gray-400 hover:text-secondary transition-colors">Home</a></li>
+                        <li><a href="#services" class="text-gray-400 hover:text-secondary transition-colors">Our Services</a></li>
+                        <li><a href="#compliance" class="text-gray-400 hover:text-secondary transition-colors">Compliance</a></li>
+                        <li><a href="#about" class="text-gray-400 hover:text-secondary transition-colors">About Us</a></li>
+                        <li><a href="#contact" class="text-gray-400 hover:text-secondary transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-bold text-white mb-4 font-heading">Our Services</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-secondary transition-colors">Secretarial Services</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-secondary transition-colors">Accounting Services</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-secondary transition-colors">Auditing & Assurance</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-secondary transition-colors">Tax & Advisory</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-secondary transition-colors">Business Advisory</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-bold text-white mb-4 font-heading">Newsletter</h3>
+                    <p class="text-gray-400 mb-4">Subscribe to our newsletter for the latest updates and insights.</p>
+                    <form class="flex">
+                        <input type="email" placeholder="Your email" class="px-4 py-2 bg-gray-800 border border-gray-700 rounded-l-lg focus:outline-none focus:ring-2 focus:ring-secondary focus:border-transparent w-full">
+                        <button type="submit" class="bg-secondary text-primary px-4 rounded-r-lg hover:bg-opacity-90 transition-colors">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="pt-8 border-t border-gray-800">
+                <div class="flex flex-col md:flex-row justify-between items-center">
+                    <p class="text-gray-500 text-sm">&copy; 2024 First Preference Consultancy. All rights reserved.</p>
+                    <div class="flex space-x-6 mt-4 md:mt-0">
+                        <a href="#" class="text-gray-500 hover:text-secondary text-sm transition-colors">Privacy Policy</a>
+                        <a href="#" class="text-gray-500 hover:text-secondary text-sm transition-colors">Terms of Service</a>
+                        <a href="#" class="text-gray-500 hover:text-secondary text-sm transition-colors">Sitemap</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Menu Toggle -->
+    <script>
+        document.getElementById('mobile-menu-button').addEventListener('click', function() {
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenu.classList.toggle('hidden');
+            
+            // Toggle icon between bars and times
+            const icon = this.querySelector('i');
+            if (icon.classList.contains('fa-bars')) {
+                icon.classList.remove('fa-bars');
+                icon.classList.add('fa-times');
+            } else {
+                icon.classList.remove('fa-times');
+                icon.classList.add('fa-bars');
+            }
+        });
+        
+        // Close mobile menu when clicking on a link
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                document.getElementById('mobile-menu').classList.add('hidden');
+                const icon = document.querySelector('#mobile-menu-button i');
+                icon.classList.remove('fa-times');
+                icon.classList.add('fa-bars');
+            });
+        });
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80, // Adjust for fixed header
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // Add shadow to navbar on scroll
+        window.addEventListener('scroll', function() {
+            const navbar = document.querySelector('nav');
+            if (window.scrollY > 10) {
+                navbar.classList.add('shadow-lg');
+                navbar.classList.add('bg-primary/95');
+            } else {
+                navbar.classList.remove('shadow-lg');
+                navbar.classList.remove('bg-primary/95');
+            }
+        });
+    </script>
+</body>
+</html>
